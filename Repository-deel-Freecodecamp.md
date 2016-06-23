@@ -16,3 +16,6 @@ Gebruik .container-fluid voor de volledige container die responsive is, die de h
 
 Automatisch schaalbaar kattenplaatje op pagina zetten:
 `<img class="img-responsive" src="http://bit.ly/fcc-running-cats">`
+
+Centeren van element:
+`<h2 class="red-text text-center">your text</h2>`
