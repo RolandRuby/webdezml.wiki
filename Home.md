@@ -1,0 +1,1 @@
+Verzamel informatie
