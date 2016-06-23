@@ -1,10 +1,10 @@
-Use .container for a responsive fixed width container.
+Gebruik .container voor een vaste breedte responsive container.
 
 ```<div class="container">
   ...
 </div>```
 
-Use .container-fluid for a full width container, spanning the entire width of your viewport.
+Use .container-fluid voor de volledige container, die de hele breedte beslaat van het scherm(pje).
 
 `` <div class="container-fluid">
   ...
