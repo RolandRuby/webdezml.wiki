@@ -13,3 +13,6 @@ Gebruik .container-fluid voor de volledige container die responsive is, die de h
 `<div class="container-fluid">`
   `...`
 `</div>`
+
+Automatisch schaalbaar kattenplaatje op pagina zetten:
+`<img class="img-responsive" src="http://bit.ly/fcc-running-cats">`
