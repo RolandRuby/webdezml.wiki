@@ -1,3 +1,8 @@
+You can add Bootstrap to any app just by including it with:
+
+```<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css"/> at the top of your HTML.```
+
+
 Gebruik .container voor een vaste breedte responsive container.
 
 ```<div class="container">
