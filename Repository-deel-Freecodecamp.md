@@ -52,10 +52,10 @@ col-xs-4 betekent in kolom 4, extra klein
 ![Grid](https://camo.githubusercontent.com/dde8b8329db4e732d8fc91a3fad4de9e6e2dd53e/68747470733a2f2f7777772e657665726e6f74652e636f6d2f73686172642f733131362f73682f66303934346439372d303862382d343631352d383237332d6133323762663431666230352f646531613361636263656566383961652f646565702f302f)
 
 Je kunt elementen in een rij opnemen met `div class="row"` en dan binnen die rij de positie bepalen met gebruikmaking van bovenstaande grid:
-`<div class="row">
+<div class="row">
 
   <div class="col-xs-4"><button class="btn btn-block btn-primary">Like</button></div>
   <div class="col-xs-4"><button class="btn btn-block btn-info">Info</button></div>
   <div class="col-xs-4"><button class="btn btn-block btn-danger">Delete</button></div>
 
-</div>`
+</div>
