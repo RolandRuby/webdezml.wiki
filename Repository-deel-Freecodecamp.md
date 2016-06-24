@@ -1,5 +1,5 @@
 # Bootstrap
-Bootstrap is een techniek die een goede weergave op ook de mobiele mogelijk maakt. Om er gebruik van te maken neem je de volgende code op in bovenaan de pagina:
+Bootstrap is een techniek die een goede weergave op ook de mobiele mogelijk maakt. Om er gebruik van te maken neem je de volgende code op bovenaan de pagina:
 
 `<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css"/>`
 
