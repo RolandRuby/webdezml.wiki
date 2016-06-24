@@ -61,7 +61,7 @@ Je kunt elementen in een rij opnemen met `div class="row"` en dan binnen die rij
      <div class="col-xs-4"><button class="btn btn-block btn-danger">Delete</button></div>
      </div>
 
-Je kunt een bibliotheek genaamd "Awesome Icons" toevoegen aan je app. Neem hiervoor de volgende regel op bovenaan je html:
+Je kunt een bibliotheek genaamd "Awesome Icons" toevoegen aan je app ([Awesome Icons](http://fontawesome.io/icons/)). Neem hiervoor de volgende regel op bovenaan je html:
 
      <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css"/>
 
@@ -71,7 +71,7 @@ Je kunt een bibliotheek genaamd "Awesome Icons" toevoegen aan je app. Neem hierv
 Delete button: fa-trash
 Info knop: fa-info
 
-[Awesome Icons](http://fontawesome.io/icons/)
+
 
 
 
