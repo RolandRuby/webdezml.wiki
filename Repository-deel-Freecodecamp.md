@@ -53,9 +53,9 @@ col-xs-4 betekent in kolom 4, extra klein
 
 Je kunt elementen in een rij opnemen met `div class="row"` en dan binnen die rij de positie bepalen met gebruikmaking van bovenstaande grid:
 
-     `<div class="row">`
-     `<div class="col-xs-4"><button class="btn btn-block btn-primary">Like</button></div>`
-     `<div class="col-xs-4"><button class="btn btn-block btn-info">Info</button></div>`
-     `<div class="col-xs-4"><button class="btn btn-block btn-danger">Delete</button></div>`
-     `</div>`
+     <div class="row">
+     <div class="col-xs-4"><button class="btn btn-block btn-primary">Like</button></div>
+     <div class="col-xs-4"><button class="btn btn-block btn-info">Info</button></div>
+     <div class="col-xs-4"><button class="btn btn-block btn-danger">Delete</button></div>
+     </div>
 
