@@ -61,3 +61,15 @@ Je kunt elementen in een rij opnemen met `div class="row"` en dan binnen die rij
      <div class="col-xs-4"><button class="btn btn-block btn-danger">Delete</button></div>
      </div>
 
+Je kunt een bibliotheek genaamd "Awesome Icons" toevoegen aan je app. Neem hiervoor de volgende regel op bovenaan je html:
+
+     <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css"/>
+
+"Like" duimpje op de knop laten weergeven:
+    <i class="fa fa-thumbs-up"><button class="btn btn-block btn-primary">Like</i></button>
+
+Delete button: fa-trash
+Info knop: fa-info
+
+
+
