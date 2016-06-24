@@ -66,7 +66,7 @@ Je kunt een bibliotheek genaamd "Awesome Icons" toevoegen aan je app ([Awesome I
      <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css"/>
 
 "Like" duimpje op de knop laten weergeven:
-    <i class="fa fa-thumbs-up"><button class="btn btn-block btn-primary">Like</i></button>
+    `<i class="fa fa-thumbs-up"><button class="btn btn-block btn-primary">Like</i></button>`
 
 Delete button: "fa-trash"
 Info knop: "fa-info"
