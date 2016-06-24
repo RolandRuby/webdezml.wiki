@@ -1,1 +1,1 @@
-Wat ik belangrijk vind om te onthouden hier opgeschreven maar ook niet alles.
+Wat ik belangrijk vind om te onthouden hier opgeschreven.
