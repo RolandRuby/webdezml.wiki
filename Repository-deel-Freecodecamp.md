@@ -41,9 +41,9 @@ Button rood:
 `<button class="btn btn-block btn-danger">Delete</button>`
 
 3 bootstrap buttons naast elkaar plaatsen:
-`<div class="col-xs-4">  <button class="btn btn-block btn-primary">Like</button></div>
-    <div class="col-xs-4"> <button class="btn btn-block btn-info">Info</button></div>
-    <div class="col-xs-4"> <button class="btn btn-block btn" >Delete</button></div>`
+    <div class="col-xs-4">  <button class="btn btn-block btn-primary">Like</button></div>
+        <div class="col-xs-4"> <button class="btn btn-block btn-info">Info</button></div>
+        <div class="col-xs-4"> <button class="btn btn-block btn" >Delete</button></div>
 col-xs-4 betekent in kolom 4, extra klein
 
 [Buttons bootstrap](http://getbootstrap.com/css/#buttons)
