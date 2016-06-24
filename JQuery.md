@@ -1,5 +1,11 @@
 #jQuery
 
+Inside your script element, add this code: $(document).ready(function() { to your script. Then close it on the following line (still inside your script element) with: });
+
+<script> $(document).ready(function(){
+
+});</script>
+
 De volgende code laat de buttons op en neer gaan en text-primary heen en weer gaan.
     <script>
     $(document).ready(function() {
@@ -50,7 +56,7 @@ $("h3").html("<em>jQuery Playground</em>");   {vertaling volgt}
 jQuery also has a similar function called .text() verandert tekst zonder tags toe te voegen. In other words, this function will not evaluate any HTML tags passed to it, but will instead treat it as the text you want to replace the existing content with.
 
 
-##Remove an Element Using jQuery
+### Remove an Element Using jQuery
 Now let's remove an HTML element from your page using jQuery.
 
 jQuery has a function called .remove() that will remove an HTML element entirely
