@@ -46,7 +46,7 @@ Button rood:
         <div class="col-xs-4"> <button class="btn btn-block btn-info">Info</button></div>
         <div class="col-xs-4"> <button class="btn btn-block btn" >Delete</button></div>
 
-col-xs-4 betekent in kolom 4, extra klein
+col-xs-4 corresponderend met grid 4 (zie image hieronder), extra klein
 
 [Buttons bootstrap](http://getbootstrap.com/css/#buttons)
 
