@@ -1,10 +1,14 @@
 #jQuery
 
-Inside your script element, add this code: $(document).ready(function() { to your script. Then close it on the following line (still inside your script element) with: });
+Inside your script element, add this code: 
 
-<script> $(document).ready(function(){
+    $(document).ready(function() { to your script. 
 
-});</script>
+Then close it on the following line (still inside your script element) with: });
+
+    <script> $(document).ready(function(){
+    ...
+    });</script>
 
 De volgende code laat de buttons op en neer gaan en text-primary heen en weer gaan.
     <script>
