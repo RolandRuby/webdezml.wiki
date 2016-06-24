@@ -26,3 +26,24 @@ Bootstrap heeft zijn eigen stijl button elementen, die zien er beter uit dan de 
 
 `<button type="submit" class="btn">Like</button>` De button krijgt de breedte van de tekst
 `<button class="btn btn-block">Like</button>` Button die de volledige breedte van scherm inneemt
+
+#Bootstrap button kleuren
+De btn-primary class is de voornaamste kleur die je in je app gebruikt. Het is nuttig om hiermee te kunnen "highlighten".
+Deze class heeft ook de class btn en btn-block nodig.
+
+Button donkerblauw: 
+`<button class="btn btn-block btn-primary">Like</button>`
+
+Button lichtblauw
+`<button class="btn btn-block btn-primary btn-info">Info</button>`
+
+Button rood:
+`<button class="btn btn-block btn-danger">Delete</button>`
+
+3 bootstrap buttons naast elkaar plaatsen:
+`<div class="col-xs-4">  <button class="btn btn-block btn-primary">Like</button></div>
+    <div class="col-xs-4"> <button class="btn btn-block btn-info">Info</button></div>
+    <div class="col-xs-4"> <button class="btn btn-block btn" >Delete</button></div>`
+col-xs-4 betekent in kolom 4, extra klein
+
+[Buttons bootstrap](http://getbootstrap.com/css/#buttons)
