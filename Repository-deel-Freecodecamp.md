@@ -71,5 +71,7 @@ Je kunt een bibliotheek genaamd "Awesome Icons" toevoegen aan je app. Neem hierv
 Delete button: fa-trash
 Info knop: fa-info
 
+[Awesome Icons](http://fontawesome.io/icons/)
+
 
 
