@@ -67,3 +67,29 @@ jQuery has a function called .remove() that will remove an HTML element entirely
 Remove element target4 from the page by using the .remove() function.
 
      .remove()
+
+voorbeeld:
+
+    $("#target4").remove("#target4");
+
+
+Gebruik appendTo om elementen te verschuiven met jQuery
+We gaan proberen om een element van de ene div naar de ander te laten verschuiven
+
+jQuery heeft de functie appendTo() die HTML elements selecteert en deze aan een ander element plakt.
+
+For example, if we wanted to move target4 from our right well to our left well, we would use:
+
+    $("#target4").appendTo("#left-well");
+
+
+Clone an Element Using jQuery
+In addition to moving elements, you can also copy them from one place to another.
+
+jQuery has a function called clone() that makes a copy of an element.
+
+For example, if we wanted to copy target2 from our left-well to our right-well, we would use:
+
+    $("#target2").clone().appendTo("#right-well");
+
+de combinatie van twee functies heeft function chaining. Hier kloon je eerst iets en dan plak je het gekloonde naar rechts.
