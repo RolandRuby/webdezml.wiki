@@ -68,8 +68,8 @@ Je kunt een bibliotheek genaamd "Awesome Icons" toevoegen aan je app ([Awesome I
 "Like" duimpje op de knop laten weergeven:
     <i class="fa fa-thumbs-up"><button class="btn btn-block btn-primary">Like</i></button>
 
-Delete button: fa-trash
-Info knop: fa-info
+Delete button: "fa-trash"
+Info knop: "fa-info"
 
 
 
