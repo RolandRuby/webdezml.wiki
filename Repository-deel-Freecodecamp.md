@@ -19,3 +19,8 @@ Automatisch schaalbaar kattenplaatje op pagina zetten:
 
 Centeren van element tekst:
 `<h2 class="red-text text-center">your text</h2>`
+
+Bootstrap has its own styles for button elements, which look much better than the plain HTML ones.
+Bootstrap heeft zijn eigen stijl button elementen, die zien er beter uit dan de eenvoudige HTML buttons.
+
+`<button type="submit" class="btn">Like</button>`
