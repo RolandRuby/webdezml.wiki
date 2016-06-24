@@ -22,7 +22,7 @@ Centeren van element tekst:
 `<h2 class="red-text text-center">your text</h2>`
 
 # Bootstrap buttons
-Bootstrap heeft zijn eigen stijl button elementen, die zien er beter uit dan de eenvoudige HTML buttons.
+Bootstrap heeft zijn eigen stijl button elementen, die zien er beter uit dan de eenvoudige HTML buttons. Ze kunnen aan class a (link), class input of class button toegevoeg worden. 
 
 `<button type="submit" class="btn">Like</button>` De button krijgt de breedte van de tekst
 `<button class="btn btn-block">Like</button>` Button die de volledige breedte van scherm inneemt
