@@ -1,6 +1,6 @@
 #JQuery
 
-De volgende code laat de buttons op en neer gaan en te text-primary heen en weer gaan.
+De volgende code laat de buttons op en neer gaan en text-primary heen en weer gaan.
     <script>
     $(document).ready(function() {
     $("button").addClass("animated bounce");
