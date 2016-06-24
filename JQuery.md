@@ -20,12 +20,12 @@ Deze kun je dan zo aanroepen:
 m.b.v type: $("button"), class: $(".btn"), òf id $("#target1").
 
 
-Een class toevoegen heb je gezien, gaat met addClass, een class verwijderen gaat met:
+Een class toevoegen heb je gezien, gaat met addClass, een class verwijderen gaat met removeClass:
 
     $("#target2").removeClass("btn-default");
 
 Met JQuery kun je ook CSS dynamisch aanpassen:
-JQuery heeft een funcite .css() waarmee je de CSS kunt laten veranderen.
+JQuery heeft een functie .css() waarmee je de CSS kunt laten veranderen.
 
 Op de volgende manier kun je de kleur van #target1 aan laten passen naar blauw:
 
