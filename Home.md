@@ -1,1 +1,1 @@
-Verzamel informatie
+Wat ik belangrijk vind om te onthouden hier opgeschreven maar ook niet alles.
