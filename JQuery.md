@@ -93,3 +93,27 @@ For example, if we wanted to copy target2 from our left-well to our right-well, 
     $("#target2").clone().appendTo("#right-well");
 
 de combinatie van twee functies heeft function chaining. Hier kloon je eerst iets en dan plak je het gekloonde naar rechts.
+
+Target the Parent of an Element Using jQuery
+Ieder HTML element heeft een parent element waarin de eigenschappen vastgelegd zijn.
+
+For example, your jQuery Playground h3 element has the parent element of <div class="container-fluid">, which itself has the parent body.
+
+jQuery has a function called parent() that allows you to access the parent of whichever element you've selected.
+
+Here's an example of how you would use the parent() function if you wanted to give the parent element of the left-well element a background color of blue:
+
+$("#left-well").parent().css("background-color", "blue")
+
+
+Target the Children of an Element Using jQuery
+Many HTML elements have children which inherit their properties from their parent HTML elements.
+
+For example, every HTML element is a child of your body element, and your "jQuery Playground" h3 element is a child of your <div class="container-fluid"> element.
+
+jQuery has a function called children() that allows you to access the children of whichever element you've selected.
+
+Here's an example of how you would use the children() function to give the children of your left-well element the color of blue:
+
+$("#left-well").children().css("color", "blue")
+
