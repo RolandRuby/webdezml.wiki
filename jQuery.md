@@ -141,5 +141,9 @@ Here's how we would make the entire body fade out:
 
     $("body").addClass("animated fadeOut");
 
+De elementen geanimeerd schudden en dan verwijderen:
+
+    $("body").addClass("animated hinge body");
+
 
 
