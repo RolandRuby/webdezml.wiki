@@ -120,3 +120,13 @@ $("#left-well").children().css("color", "blue")
 
 Het zo aan elkaar knopen van twee functies heet "function chaining"
 
+Je kunt een specifiek "child" aanspreken door een selector te gebruiken op de volgende manier:
+target:nth-child(n). Hiermee kun je een specifiek(e) child-element of class aanspreken.
+
+Op de volgende manier kun je een derde element in elke "well" de animeer/dans klasse geven
+Here's how you would give the third element in each well the bounce class:
+
+    $(".target:nth-child(3)").addClass("animated bounce");
+
+
+
