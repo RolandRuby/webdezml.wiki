@@ -125,5 +125,21 @@ Here's how you would give the third element in each well the bounce class:
 
     $(".target:nth-child(3)").addClass("animated bounce");
 
+Target Even Numbered Elements Using jQuery
+You can also target all the even-numbered elements.
+
+    $(".target:odd").addClass("animated shake");
+
+: ... target all the odd-numbered elements with class target and give them classes "animated" and "shake"
+
+Note that jQuery is zero-indexed, meaning that, counter-intuitively, :odd selects the second element, fourth element, and so on.
+
+Pagina laten verdwijnen
+jQuery can target the body element as well.
+
+Here's how we would make the entire body fade out: 
+
+    $("body").addClass("animated fadeOut");
+
 
 
