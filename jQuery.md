@@ -110,7 +110,7 @@ jQuery has a function called children() that allows you to access the children o
 
 Here's an example of how you would use the children() function to give the children of your left-well element the color of blue:
 
-$("#left-well").children().css("color", "blue")
+    $("#left-well").children().css("color", "blue")
 
 Het zo aan elkaar knopen van twee functies heet "function chaining"
 
