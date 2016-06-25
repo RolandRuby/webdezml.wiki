@@ -40,7 +40,7 @@ Op de volgende manier kun je de kleur van #target1 aan laten passen naar blauw:
     $("#target1").css("color", "blue");
 
 "Disablen" van een element met gebruikmaking van jQuery
-Je kunt óók de niet CSS eigenschappen van HTML met jQuerie aanpassen
+Je kunt óók de niet CSS eigenschappen van HTML met jQuerie aanpassen.
 Je kunt bijvoorbeeld buttons "disablen". Dit houdt in dat de button "grayed-out" weergegeven wordt en dat deze niet reageert op klikken.
 
 Zo kun je properties van een element "disablen":
@@ -48,19 +48,20 @@ Zo kun je properties van een element "disablen":
     $("button").prop("disabled", true);
 
 Tekst veranderen in een element met gebruikmaking van jQuery
-jQuery has a function called .html() hiermee kun je element code totaal overschrijven
+jQuery has a function called .html() hiermee kun je element code totaal overschrijven.
 
 Zo kun je de tekst van onze heading overschrijven en benadrukken:
 
-$("h3").html("<em>jQuery Playground</em>");
+    $("h3").html("<em>jQuery Playground</em>");
 
-.text()
+Gebruik in plaats van .html()
+    .text()   ...
 
-zelfde als voorgaande, alleen evalueert deze de code niet
+... wanneer je niet wilt dat de code geevalueerd wordt.
 
-### Het verwijderen van een element met jQuery
+### Het verwijderen van een element met jQuery.
 
-jQuery heeft een functie .remove() die een HTML element helemaal kan verwijderen
+jQuery heeft een functie .remove() die een HTML element helemaal kan verwijderen.
 
      .remove()
 
@@ -68,37 +69,36 @@ voorbeeld:
 
     $("#target4").remove("#target4");
 
-
 Verschuiven van elementen:
 
-jQuery heeft de functie appendTo() die HTML elements selecteert en deze aan een ander element plakt.
+jQuery heeft de functie appendTo() die een HTML element selecteert en deze aan een ander element plakt.
 
     $("#target4").appendTo("#left-well");
 
 Verschuift target4 van rechts naar links:
 
-Clone an Element Using jQuery
-In addition to moving elements, you can also copy them from one place to another.
+Element "clonen":
+Een kopie maken van een element: clone()
+Voorbeeld:
 
-jQuery has a function called clone() that makes a copy of an element.
+        $("#target2").clone().appendTo("#right-well");
 
-For example, if we wanted to copy target2 from our left-well to our right-well, we would use:
+Hiermee kopieren we target2 van de linker-well, naar de rechterwell.
+De combinatie van zoals hierboven twee functies heet "function chaining". 
+Hierboven kloon/kopieer je eerst iets en dan plak je het gekloonde/gekopieerde naar rechts.
 
-    $("#target2").clone().appendTo("#right-well");
-
-de combinatie van twee functies heeft function chaining. Hier kloon je eerst iets en dan plak je het gekloonde naar rechts.
-
-Target the Parent of an Element Using jQuery
+De "Parent" van een element benaderen met jQuery
 Ieder HTML element heeft een parent element waarin de eigenschappen vastgelegd zijn.
 
 For example, your jQuery Playground h3 element has the parent element of <div class="container-fluid">, which itself has the parent body.
 
-jQuery has a function called parent() that allows you to access the parent of whichever element you've selected.
+jQuery heeft de functie parent() waarmee je de parent van een element kunt selecteren. Elk element heeft een parent.
 
-Here's an example of how you would use the parent() function if you wanted to give the parent element of the left-well element a background color of blue:
+Voorbeeld:
 
 $("#left-well").parent().css("background-color", "blue")
 
+Hiermee kun je de parent en alle opvolging een blauwe achtergrond geven (gebruik van inheritance).
 
 ### child eigenschappen van een element benaderen met behulp van jQuery
 
