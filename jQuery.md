@@ -90,7 +90,7 @@ Hierboven kloon/kopieer je eerst iets en dan plak je het gekloonde/gekopieerde n
 De "Parent" van een element benaderen met jQuery
 Ieder HTML element heeft een parent element waarin de eigenschappen vastgelegd zijn.
 
-For example, your jQuery Playground h3 element has the parent element of <div class="container-fluid">, which itself has the parent body.
+For example, your jQuery Playground h3 element has the parent element of `<div class="container-fluid">`, which itself has the parent body.
 
 jQuery heeft de functie parent() waarmee je de parent van een element kunt selecteren. Elk element heeft een parent.
 
