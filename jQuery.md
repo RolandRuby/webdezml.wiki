@@ -24,9 +24,9 @@ Deze kun je dan zo aanroepen:
 
 3 manier om in het script een element aan te roepen:
 m.b.v type: 
-button: $("button")
-class:  $(".btn")
-id:     $("#target1")
+* button: $("button")
+* class:  $(".btn")
+* id:     $("#target1")
 
 Een class toevoegen heb je gezien, gaat met addClass, een class verwijderen gaat met removeClass:
 
