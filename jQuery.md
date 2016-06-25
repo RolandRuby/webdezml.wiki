@@ -1,10 +1,6 @@
 #jQuery
 
-Inside your script element, add this code: 
-
-    $(document).ready(function() { to your script. 
-
-Then close it on the following line (still inside your script element) with: });
+Voeg bovenaan de pagina de volgende code toe: 
 
     <script> $(document).ready(function(){
     ...
@@ -18,17 +14,19 @@ De volgende code laat de buttons op en neer gaan en text-primary heen en weer ga
     });
     </script>
 
-In de volgende regel staat een id met naam "target1"
+In de regel hieronder staat een id met naam "target1"
 
      <button class="btn btn-default target" id="target1">#target1</button>
 
 Deze kun je dan zo aanroepen:
 
-    $("#target3").addClass("animated fadeOut");
+    $("#target1").addClass("animated fadeOut");
 
 3 manier om in het script een element aan te roepen:
-m.b.v type: $("button"), class: $(".btn"), òf id $("#target1").
-
+m.b.v type: 
+button: $("button")
+class:  $(".btn")
+id:     $("#target1")
 
 Een class toevoegen heb je gezien, gaat met addClass, een class verwijderen gaat met removeClass:
 
@@ -45,26 +43,24 @@ Op de volgende manier kun je de kleur van #target1 aan laten passen naar blauw:
 Je kunt óók de niet CSS eigenschappen van HTML met jQuerie aanpassen
 Je kunt bijvoorbeeld buttons "disablen". Dit houdt in dat de button "grayed-out" weergegeven wordt en dat deze niet reageert op klikken.
 
-jQuery has a function called .prop() that allows you to adjust the properties of elements.
-Zo kun je "disablen":
+Zo kun je properties van een element "disablen":
 
     $("button").prop("disabled", true);
 
 Tekst veranderen in een element met gebruikmaking van jQuery
-jQuery has a function called .html() that lets you add HTML tags and text within an element. Any content previously within the element will be completely replaced with the content you provide using this function.
+jQuery has a function called .html() hiermee kun je element code totaal overschrijven
 
-Here's how you would rewrite and emphasize the text of our heading:
+Zo kun je de tekst van onze heading overschrijven en benadrukken:
 
-$("h3").html("<em>jQuery Playground</em>");   {vertaling volgt}
+$("h3").html("<em>jQuery Playground</em>");
 
-jQuery also has a similar function called .text() verandert tekst zonder tags toe te voegen. In other words, this function will not evaluate any HTML tags passed to it, but will instead treat it as the text you want to replace the existing content with.
+.text()
 
+zelfde als voorgaande, alleen evalueert deze de code niet
 
-### Remove an Element Using jQuery
+### Het verwijderen van een element met jQuery
 
-jQuery has a function called .remove() that will remove an HTML element entirely
-
-Remove element target4 from the page by using the .remove() function.
+jQuery heeft een functie .remove() die een HTML element helemaal kan verwijderen
 
      .remove()
 
@@ -73,15 +69,13 @@ voorbeeld:
     $("#target4").remove("#target4");
 
 
-Gebruik appendTo om elementen te verschuiven met jQuery
-We gaan proberen om een element van de ene div naar de ander te laten verschuiven
+Verschuiven van elementen:
 
 jQuery heeft de functie appendTo() die HTML elements selecteert en deze aan een ander element plakt.
 
-For example, if we wanted to move target4 from our right well to our left well, we would use:
-
     $("#target4").appendTo("#left-well");
 
+Verschuift target4 van rechts naar links:
 
 Clone an Element Using jQuery
 In addition to moving elements, you can also copy them from one place to another.
