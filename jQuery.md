@@ -96,7 +96,7 @@ jQuery heeft de functie parent() waarmee je de parent van een element kunt selec
 
 Voorbeeld:
 
-$("#left-well").parent().css("background-color", "blue")
+    $("#left-well").parent().css("background-color", "blue")
 
 Hiermee kun je de parent en alle opvolging een blauwe achtergrond geven (gebruik van inheritance).
 
