@@ -104,7 +104,7 @@ Hiermee kun je de parent en alle opvolging een blauwe achtergrond geven (gebruik
 
 Many HTML elements have children which inherit their properties from their parent HTML elements.
 
-For example, every HTML element is a child of your `body` element, and your "jQuery Playground" h3 element is a child of your <div class="container-fluid"> element.
+For example, every HTML element is a child of your `body` element, and your "jQuery Playground" h3 element is a child of your `<div class="container-fluid">` element.
 
 jQuery has a function called children() that allows you to access the children of whichever element you've selected.
 
